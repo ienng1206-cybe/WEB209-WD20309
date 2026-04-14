@@ -1,0 +1,66 @@
+{
+  "products": [
+    {
+      "name": "Cargo Pants",
+      "image": "/images/quan2.png",
+      "price": 320000,
+      "description": "Durable cargo pants with multiple pockets and adjustable cuffs.",
+      "categoryId": 2,
+      "id": 4
+    },
+    {
+      "name": "Polo Shirt",
+      "image": "/images/ao3.png",
+      "price": 180000,
+      "description": "Classic cotton polo shirt, breathable and elegant for daily wear.",
+      "categoryId": 1,
+      "id": 5
+    },
+    {
+      "name": "Jogger Sweatpants",
+      "image": "/images/quan3.png",
+      "price": 210000,
+      "description": "Soft fleece joggers with elastic waist and tapered legs.",
+      "categoryId": 2,
+      "id": 6
+    },
+    {
+      "name": "Denim Jacket",
+      "image": "/images/ao4.png",
+      "price": 44999999999,
+      "description": "Classic blue denim jacket, timeless layering piece.",
+      "categoryId": 1,
+      "id": 7
+    },
+    {
+      "name": "ducknfkf1",
+      "image": "https://htmediagroup.vn/wp-content/uploads/2021/12/Ao-pijama-6-min.jpg.webp",
+      "price": 2222,
+      "description": "kagnjoaiehg0iweh0ijg-wojf0",
+      "categoryId": 2,
+      "id": 9
+    },
+    {
+      "name": "ádf",
+      "image": "1234",
+      "price": 12345,
+      "description": "sdcfvevfavfgt",
+      "categoryId": 1,
+      "id": 10
+    }
+  ],
+  "categories": [
+    {
+      "id": 1,
+      "name": "Áo"
+    },
+    {
+      "id": 2,
+      "name": "Quần"
+    },
+    {
+      "name": "Váy",
+      "id": 3
+    }
+  ]
+}
